@@ -70,3 +70,4 @@ Go step by step: start here
 51. [Capstone: safe replies to session commands](lessons/51-session-replies)
 52. [Capstone: durable command idempotency](lessons/52-command-idempotency)
 53. [Capstone: keep membership valid through commit](lessons/53-membership-lock)
+54. [Capstone: cancel a read waiting for a database connection](lessons/54-pool-wait)
