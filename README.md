@@ -71,3 +71,4 @@ Go step by step: start here
 52. [Capstone: durable command idempotency](lessons/52-command-idempotency)
 53. [Capstone: keep membership valid through commit](lessons/53-membership-lock)
 54. [Capstone: cancel a read waiting for a database connection](lessons/54-pool-wait)
+55. [Capstone: measure database pool waiting between snapshots](lessons/55-pool-stats)

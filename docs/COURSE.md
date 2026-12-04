@@ -91,6 +91,7 @@ The course favors the standard library, simple packages, useful zero values, cle
 52. Capstone XXXIII: reconcile repeated sends with an immutable scoped PostgreSQL receipt, reject changed input, then commit one outbox event atomically as an exercise.
 53. Capstone XXXIV: hold scoped active membership through message commit, test concurrent revocation, then bound transaction-local lock waiting as an exercise.
 54. Capstone XXXV: distinguish pool waiting from SQL waiting and give connection acquisition its own deadline as an exercise.
+55. Capstone XXXVI: compare database pool wait counters between snapshots and track the baseline across pool replacement as an exercise.
 
 **Capstone:** complete the vertical slice with PostgreSQL, migrations, API tests, observability, Docker, and CI.
 
