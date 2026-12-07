@@ -72,3 +72,4 @@ Go step by step: start here
 53. [Capstone: keep membership valid through commit](lessons/53-membership-lock)
 54. [Capstone: cancel a read waiting for a database connection](lessons/54-pool-wait)
 55. [Capstone: measure database pool waiting between snapshots](lessons/55-pool-stats)
+56. [Capstone: retry the whole transaction after a serialization failure](lessons/56-serializable-retry)

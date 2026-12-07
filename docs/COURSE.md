@@ -92,6 +92,7 @@ The course favors the standard library, simple packages, useful zero values, cle
 53. Capstone XXXIV: hold scoped active membership through message commit, test concurrent revocation, then bound transaction-local lock waiting as an exercise.
 54. Capstone XXXV: distinguish pool waiting from SQL waiting and give connection acquisition its own deadline as an exercise.
 55. Capstone XXXVI: compare database pool wait counters between snapshots and track the baseline across pool replacement as an exercise.
+56. Capstone XXXVII: retry the full PostgreSQL transaction after SQLSTATE 40001, then add a cancelable delay between attempts as an exercise.
 
 **Capstone:** complete the vertical slice with PostgreSQL, migrations, API tests, observability, Docker, and CI.
 
