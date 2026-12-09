@@ -74,3 +74,4 @@ Go step by step: start here
 55. [Capstone: measure database pool waiting between snapshots](lessons/55-pool-stats)
 56. [Capstone: retry the whole transaction after a serialization failure](lessons/56-serializable-retry)
 57. [Capstone: claim PostgreSQL jobs without waiting on locked rows](lessons/57-job-claims)
+58. [Capstone: stage and validate a PostgreSQL CHECK constraint](lessons/58-check-validation)
