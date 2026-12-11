@@ -96,6 +96,7 @@ The course favors the standard library, simple packages, useful zero values, cle
 57. Capstone XXXVIII: lease a bounded batch of PostgreSQL jobs with SKIP LOCKED, then acknowledge delivery only for the current unexpired attempt as an exercise.
 58. Capstone XXXIX: install and validate a PostgreSQL CHECK in separate steps, then repair legacy values in bounded batches as an exercise.
 59. Capstone XL: recover an invalid PostgreSQL index after a failed concurrent build, then report duplicate keys as an exercise.
+60. Capstone XLI: compare PostgreSQL plans before and after a composite index, then count named index scans in the JSON tree as an exercise.
 
 **Capstone:** complete the vertical slice with PostgreSQL, migrations, API tests, observability, Docker, and CI.
 
