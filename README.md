@@ -77,3 +77,4 @@ Go step by step: start here
 58. [Capstone: stage and validate a PostgreSQL CHECK constraint](lessons/58-check-validation)
 59. [Capstone: verify a PostgreSQL index after a concurrent build](lessons/59-concurrent-index)
 60. [Capstone: read PostgreSQL query plans before and after an index](lessons/60-explain-plans)
+61. [Capstone: compare generic and custom plans for a partial index](lessons/61-partial-index-plans)
