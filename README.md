@@ -78,3 +78,4 @@ Go step by step: start here
 59. [Capstone: verify a PostgreSQL index after a concurrent build](lessons/59-concurrent-index)
 60. [Capstone: read PostgreSQL query plans before and after an index](lessons/60-explain-plans)
 61. [Capstone: compare generic and custom plans for a partial index](lessons/61-partial-index-plans)
+62. [Capstone: find the session blocking a PostgreSQL lock](lessons/62-lock-blockers)

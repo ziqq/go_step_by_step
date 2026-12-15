@@ -98,6 +98,7 @@ The course favors the standard library, simple packages, useful zero values, cle
 59. Capstone XL: recover an invalid PostgreSQL index after a failed concurrent build, then report duplicate keys as an exercise.
 60. Capstone XLI: compare PostgreSQL plans before and after a composite index, then count named index scans in the JSON tree as an exercise.
 61. Capstone XLII: compare partial-index eligibility in generic and custom plans, then read prepared-plan counters in one session as an exercise.
+62. Capstone XLIII: observe a PostgreSQL lock blocker and its release, then resolve terminal blockers in a recorded graph as an exercise.
 
 **Capstone:** complete the vertical slice with PostgreSQL, migrations, API tests, observability, Docker, and CI.
 
