@@ -100,6 +100,7 @@ The course favors the standard library, simple packages, useful zero values, cle
 61. Capstone XLII: compare partial-index eligibility in generic and custom plans, then read prepared-plan counters in one session as an exercise.
 62. Capstone XLIII: observe a PostgreSQL lock blocker and its release, then resolve terminal blockers in a recorded graph as an exercise.
 63. Capstone XLIV: roll back part of a PostgreSQL transaction with a savepoint, then recover from one expected label conflict as an exercise.
+64. Capstone XLV: compare opposite and shared PostgreSQL lock orders, then plan a batch of lock IDs as an exercise.
 
 **Capstone:** complete the vertical slice with PostgreSQL, migrations, API tests, observability, Docker, and CI.
 

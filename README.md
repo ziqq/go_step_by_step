@@ -80,3 +80,4 @@ Go step by step: start here
 61. [Capstone: compare generic and custom plans for a partial index](lessons/61-partial-index-plans)
 62. [Capstone: find the session blocking a PostgreSQL lock](lessons/62-lock-blockers)
 63. [Capstone: roll back part of a PostgreSQL transaction](lessons/63-savepoints)
+64. [Capstone: acquire PostgreSQL locks in a consistent order](lessons/64-lock-order)
