@@ -101,6 +101,7 @@ The course favors the standard library, simple packages, useful zero values, cle
 62. Capstone XLIII: observe a PostgreSQL lock blocker and its release, then resolve terminal blockers in a recorded graph as an exercise.
 63. Capstone XLIV: roll back part of a PostgreSQL transaction with a savepoint, then recover from one expected label conflict as an exercise.
 64. Capstone XLV: compare opposite and shared PostgreSQL lock orders, then plan a batch of lock IDs as an exercise.
+65. Capstone XLVI: compare row locks during a foreign-key check, then lock and read a scoped chat revision as an exercise.
 
 **Capstone:** complete the vertical slice with PostgreSQL, migrations, API tests, observability, Docker, and CI.
 
