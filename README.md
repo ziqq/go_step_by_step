@@ -82,3 +82,4 @@ Go step by step: start here
 63. [Capstone: roll back part of a PostgreSQL transaction](lessons/63-savepoints)
 64. [Capstone: acquire PostgreSQL locks in a consistent order](lessons/64-lock-order)
 65. [Capstone: choose a PostgreSQL row lock for a non-key update](lessons/65-row-lock-modes)
+66. [Capstone: wake readers with PostgreSQL notifications](lessons/66-postgres-notify)
