@@ -103,6 +103,7 @@ The course favors the standard library, simple packages, useful zero values, cle
 64. Capstone XLV: compare opposite and shared PostgreSQL lock orders, then plan a batch of lock IDs as an exercise.
 65. Capstone XLVI: compare row locks during a foreign-key check, then lock and read a scoped chat revision as an exercise.
 66. Capstone XLVII: observe PostgreSQL notifications across transaction boundaries, then publish a scoped chat wake-up as an exercise.
+67. Capstone XLVIII: bound a PostgreSQL statement on the server, then apply a transaction-local budget to a callback as an exercise.
 
 **Capstone:** complete the vertical slice with PostgreSQL, migrations, API tests, observability, Docker, and CI.
 
