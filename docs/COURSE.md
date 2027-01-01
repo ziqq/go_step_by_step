@@ -106,6 +106,7 @@ The course favors the standard library, simple packages, useful zero values, cle
 67. Capstone XLVIII: bound a PostgreSQL statement on the server, then apply a transaction-local budget to a callback as an exercise.
 68. Capstone XLIX: observe idle and aborted PostgreSQL transactions, then report long-idle backends from activity samples as an exercise.
 69. Capstone L: limit PostgreSQL idle time in a transaction, verify session loss and pool recovery, then classify transaction errors as an exercise.
+70. Capstone LI: compare whole-transaction and per-statement PostgreSQL limits, then validate and normalize a timeout plan as an exercise.
 
 **Capstone:** complete the vertical slice with PostgreSQL, migrations, API tests, observability, Docker, and CI.
 

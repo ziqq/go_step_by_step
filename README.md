@@ -86,3 +86,4 @@ Go step by step: start here
 67. [Capstone: set a PostgreSQL time budget for each statement](lessons/67-statement-budget)
 68. [Capstone: find idle transactions in PostgreSQL](lessons/68-idle-transactions)
 69. [Capstone: limit idle time in a PostgreSQL transaction](lessons/69-idle-transaction-timeout)
+70. [Capstone: limit the whole PostgreSQL transaction](lessons/70-transaction-budget)
